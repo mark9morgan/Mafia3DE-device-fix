@@ -4,7 +4,9 @@
 
 Експериментальна x64 проксі-DLL `dinput8.dll` для Mafia III: Definitive Edition у Windows. Вона призначена для періодичних затримок через повторний пошук контролерів і пристроїв. Поточний код успішно збирається; останні зміни ще не перевірені у грі.
 
-Рекомендована назва репозиторію GitHub: **`mafia-iii-device-enumeration-fix`**.
+## Завантаження
+
+Завантажити [Mafia3DE Fix V0.12](https://github.com/mark9morgan/Mafia3DE-device-fix/releases/tag/Mafia3DE-Fix-V0.12).
 
 Автор проєкту — M97Morgan. Тут адаптовано код [pooka-v1/lego-games-freeze-fix](https://github.com/pooka-v1/lego-games-freeze-fix) за ліцензією MIT. У [LICENSE](LICENSE) збережені повідомлення про авторські права цього проєкту та початкового проєкту. Ліцензія MIT дозволяє використовувати код, редагувати його й брати за основу інших проєктів із дотриманням її умов та повідомлень.
 
