@@ -2,7 +2,8 @@
 
 [Українська](README_UA.md)
 
-An experimental x64 `dinput8.dll` proxy for Mafia III: Definitive Edition on Windows. It targets periodic stalls caused by repeated controller/device enumeration. The current source builds successfully; the latest changes have not yet been validated in-game.
+An experimental x64 `dinput8.dll` proxy for Mafia III: Definitive Edition on Windows. It targets periodic stalls caused by repeated controller/device enumeration. The current source builds successfully;
+Latest changes validated in-game.
 
 Created by M97Morgan. This project adapts code from [pooka-v1/lego-games-freeze-fix](https://github.com/pooka-v1/lego-games-freeze-fix) under its MIT license. Both project and upstream copyright notices are retained in [LICENSE](LICENSE). The MIT License permits use, modification, and use as a base for other projects, subject to its notice and warranty terms.
 
